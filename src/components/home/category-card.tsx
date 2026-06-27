@@ -55,47 +55,47 @@ const iconMap = {
 
 const illustrationMap = {
   "video-editor": {
-    src: "/illustrations/videoediting.png",
+    src: "/illustrations/videoediting.webp",
     alt: "Editorial illustration of a video editor working with a video timeline",
     tint: "bg-[#5B4CFF]/[0.075]",
   },
   videographer: {
-    src: "/illustrations/camera.png",
+    src: "/illustrations/camera.webp",
     alt: "Editorial illustration of a videographer with a camera",
     tint: "bg-[#8D83FF]/[0.075]",
   },
   "graphic-designer": {
-    src: "/illustrations/graphicdesigner.png",
+    src: "/illustrations/graphicdesigner.webp",
     alt: "Editorial illustration of a graphic designer creating artwork",
     tint: "bg-[#F6CDAF]/[0.11]",
   },
   "web-developer": {
-    src: "/illustrations/developer.png",
+    src: "/illustrations/developer.webp",
     alt: "Editorial illustration of a web developer building with code",
     tint: "bg-[#BCEEDC]/[0.11]",
   },
   "motion-designer": {
-    src: "/illustrations/motiondesigner.png",
+    src: "/illustrations/motiondesigner.webp",
     alt: "Editorial illustration of a motion designer using animation tools",
     tint: "bg-[#BFE6FF]/[0.11]",
   },
   "drone-operator": {
-    src: "/illustrations/drone.png",
+    src: "/illustrations/drone.webp",
     alt: "Editorial illustration of a drone operator flying a drone",
     tint: "bg-[#CDEBFF]/[0.11]",
   },
   "content-writer": {
-    src: "/illustrations/content.png",
+    src: "/illustrations/content.webp",
     alt: "Editorial illustration of a content writer working on documents",
     tint: "bg-[#EBD9BC]/[0.11]",
   },
   "social-media": {
-    src: "/illustrations/social-media.png",
+    src: "/illustrations/social-media.webp",
     alt: "Editorial illustration of a social media marketer reviewing analytics",
     tint: "bg-[#F7C7DD]/[0.1]",
   },
   "voice-over": {
-    src: "/illustrations/voice-over-artist.png",
+    src: "/illustrations/voice-over-artist.webp",
     alt: "Editorial illustration of a voice over artist recording audio",
     tint: "bg-[#A89DFF]/[0.085]",
   },
